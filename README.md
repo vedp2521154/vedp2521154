@@ -6,6 +6,8 @@
   I build distributed systems, AI assistants, and web applications.
   <br>
   <a href="https://github.com/vedp2521154?tab=repositories"><strong>Browse my repositories →</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/ved-prakash-52aa65352"><strong>LinkedIn ↗</strong></a>
 </p>
 
 <p align="center">
