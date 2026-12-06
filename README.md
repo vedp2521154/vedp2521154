@@ -48,6 +48,12 @@ A TypeScript web app for coordinating rides in a shared campus vehicle, includin
 
 The Ranchi District Taekwondo Association’s public site for clubs, events, notices, and achievements, with a protected staff area.
 
+<p>
+  <a href="https://rdta-lemon.vercel.app/">
+    <img src="assets/rdta-mat.svg" width="680" alt="Visit the Ranchi District Taekwondo Association website">
+  </a>
+</p>
+
 <details>
   <summary>More repositories and forks</summary>
 
