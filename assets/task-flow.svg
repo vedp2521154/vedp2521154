@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="174" viewBox="0 0 960 174" role="img" aria-labelledby="title desc">
+  <title id="title">Task execution flow</title>
+  <desc id="desc">A task travels from queued to processing to complete. A retry path sends failed tasks back to the queue.</desc>
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1" fill="#8493AD" opacity=".26"/>
+    </pattern>
+    <clipPath id="panel">
+      <rect x="1" y="1" width="958" height="172" rx="16"/>
+    </clipPath>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .packet { animation: travel 4.8s ease-in-out both; }
+        .worker { animation: process 4.8s ease-in-out; }
+        .complete { animation: finish 4.8s ease-in-out; }
+      }
+      @keyframes travel {
+        0%, 68%, 100% { opacity: 0; }
+        10%, 30% { opacity: 1; }
+        30%, 42% { transform: translateX(343px); }
+        42%, 62% { opacity: 1; }
+        62%, 100% { transform: translateX(686px); }
+      }
+      @keyframes process { 28%, 43% { stroke: #FFD084; } }
+      @keyframes finish { 62%, 88% { stroke: #80E4BA; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#panel)">
+    <path d="M0 0h960v174H0z" fill="#111827"/>
+    <path d="M0 0h960v174H0z" fill="url(#dots)"/>
+  </g>
+  <rect x=".5" y=".5" width="959" height="173" rx="16" fill="none" stroke="#3C4964"/>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+    <path d="M135 60h690m-503-4 5 4-5 4m338-8 5 4-5 4" stroke="#7685A1"/>
+    <path d="M480 119v19H137" stroke="#D38E80" stroke-dasharray="4 6"/>
+    <path d="m145 132-8 6 8 6" stroke="#D38E80"/>
+  </g>
+
+  <g fill="#1B2435" stroke="#8494B1" stroke-width="2">
+    <circle cx="137" cy="60" r="21" stroke="#FFD084"/>
+    <circle class="worker" cx="480" cy="60" r="21"/>
+    <circle class="complete" cx="823" cy="60" r="21"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5">
+    <path d="M129 55h16m-16 5h16m-16 5h11" stroke="#FFD084"/>
+    <path d="m482 49-9 13h7l-2 9 9-13h-7z" stroke="#A6DFFF"/>
+    <path d="m815 60 5 5 11-11" stroke="#80E4BA"/>
+  </g>
+  <g class="packet" opacity="0">
+    <circle cx="137" cy="60" r="10" fill="#FFB080" opacity=".3"/>
+    <circle cx="137" cy="60" r="5" fill="#FFE1B2"/>
+  </g>
+
+  <g fill="#EDF2FD" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="27" font-weight="700" text-anchor="middle">
+    <text x="137" y="110">Queued</text>
+    <text x="480" y="110">Processing</text>
+    <text x="823" y="110">Complete</text>
+    <rect x="262" y="122" width="102" height="31" rx="7" fill="#231E2B"/>
+    <text x="313" y="146" font-size="23" fill="#FFB7A7">Retry</text>
+  </g>
+</svg>

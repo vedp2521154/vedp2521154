@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="306" viewBox="0 0 960 306" role="img" aria-labelledby="title desc">
+  <title id="title">Ved Prakash</title>
+  <desc id="desc">A dark developer profile banner for @vedp2521154 with animated satellites and a Git branch motif.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0A101D"/>
+      <stop offset="1" stop-color="#151B2B"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#654659" stop-opacity=".53"/>
+      <stop offset="1" stop-color="#654659" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#FFD084"/>
+      <stop offset="1" stop-color="#FF8E78"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#91A1C1" stroke-opacity=".14"/>
+    </pattern>
+    <clipPath id="panel">
+      <rect x="1" y="1" width="958" height="304" rx="22"/>
+    </clipPath>
+    <style>
+      .satellite { transform-origin: 744px 151px; }
+      @media (prefers-reduced-motion: no-preference) {
+        .outer { animation: orbit 4.8s cubic-bezier(.42, 0, .58, 1); }
+        .inner { animation: orbit 4.8s cubic-bezier(.42, 0, .58, 1) reverse; }
+        .cursor { animation: cursor 1.55s ease-in-out 3; }
+      }
+      @keyframes orbit { to { transform: rotate(360deg); } }
+      @keyframes cursor { 50% { opacity: .18; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#panel)">
+    <path fill="url(#background)" d="M0 0h960v306H0z"/>
+    <ellipse cx="752" cy="145" rx="280" ry="221" fill="url(#halo)"/>
+    <path fill="url(#grid)" d="M570 0h390v306H570z"/>
+    <path d="M572 0v306" stroke="#A5B2CC" stroke-opacity=".18"/>
+    <path d="M48 245h475" fill="none" stroke="#A5B2CC" stroke-opacity=".28"/>
+    <path d="M48 245h80" fill="none" stroke="#FFD084" stroke-width="2"/>
+
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+      <text x="48" y="72" font-size="20" font-weight="700" letter-spacing="3" fill="#FFD084">@vedp2521154</text>
+      <text x="48" y="212" font-size="26" fill="#D5DEEE">Systems / AI / Web</text>
+    </g>
+    <text x="44" y="159" fill="#F6F8FF" font-family="system-ui, Segoe UI, sans-serif" font-size="74" font-weight="800" letter-spacing="-3.8">Ved Prakash</text>
+    <rect class="cursor" x="321" y="191" width="13" height="24" rx="2" fill="url(#accent)"/>
+
+    <g fill="none">
+      <circle cx="744" cy="151" r="111" stroke="#FFB080" stroke-opacity=".43" stroke-dasharray="1 7" stroke-linecap="round" stroke-width="2"/>
+      <circle cx="744" cy="151" r="84" stroke="#9FADC9" stroke-opacity=".39"/>
+      <circle cx="744" cy="151" r="62" fill="#111727" stroke="#52617E"/>
+      <path d="M723 126v48m0-3c0-17 41-12 41-39" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g fill="#141A2A" stroke="url(#accent)" stroke-width="4">
+      <circle cx="723" cy="123" r="7"/>
+      <circle cx="723" cy="178" r="7"/>
+      <circle cx="764" cy="123" r="7"/>
+    </g>
+
+    <g class="satellite outer">
+      <circle cx="830" cy="81" r="13" fill="#FFB080" opacity=".2"/>
+      <circle cx="830" cy="81" r="6" fill="#FFD084"/>
+    </g>
+    <g class="satellite inner">
+      <circle cx="674" cy="197" r="10" fill="#8FD8F9" opacity=".2"/>
+      <circle cx="674" cy="197" r="4.5" fill="#8FD8F9"/>
+    </g>
+    <g stroke="#9FADC9" stroke-opacity=".67" stroke-linecap="round">
+      <path d="M901 57h14m-7-7v14M861 247h12m-6-6v12M606 198h10m-5-5v10M633 61h12m-6-6v12"/>
+    </g>
+    <circle cx="913" cy="217" r="2" fill="#FFD084"/>
+    <circle cx="623" cy="111" r="2" fill="#8FD8F9"/>
+  </g>
+  <rect x=".5" y=".5" width="959" height="305" rx="22" fill="none" stroke="#3C4964"/>
+</svg>

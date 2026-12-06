@@ -1,0 +1,48 @@
+<p align="center">
+  <img src="assets/profile-banner.svg" width="960" alt="Ved Prakash, @vedp2521154">
+</p>
+
+<p align="center">
+  I build distributed systems, AI assistants, and web applications.
+  <br>
+  <a href="https://github.com/vedp2521154?tab=repositories"><strong>Browse my repositories →</strong></a>
+</p>
+
+<p align="center">
+  <img src="assets/python.svg" alt="Python">
+  <img src="assets/typescript.svg" alt="TypeScript">
+  <img src="assets/nextdotjs.svg" alt="Next.js">
+  <img src="assets/langgraph.svg" alt="LangGraph">
+  <img src="assets/langchain.svg" alt="LangChain">
+</p>
+
+## Selected projects
+
+### [Distributed Task Queue](https://github.com/vedp2521154/distributed-task-queue)
+
+A Python task execution system built from first principles to explore scheduling, worker failures, retries, and fault tolerance.
+
+<p>
+  <img src="assets/task-flow.svg" width="960" alt="Illustration of a task moving from the queue to a worker, then completing. A failed task can be retried.">
+</p>
+
+### [University Management Assistant](https://github.com/vedp2521154/University_Management_System)
+
+A LangGraph and LangChain assistant that routes student questions to specialized agents for admissions, exams, fees, and scholarships.
+
+### [Internal Mobility Desk](https://github.com/vedp2521154/vibe-1-sf15)
+
+A TypeScript web app for coordinating rides in a shared campus vehicle, including scheduling, waitlists, and trip history.
+
+### [RDTA Website](https://github.com/vedp2521154/rdta)
+
+The Ranchi District Taekwondo Association’s public site for clubs, events, notices, and achievements, with a protected staff area.
+
+<details>
+  <summary>More repositories and forks</summary>
+
+- [Smart Health Assistant](https://github.com/vedp2521154/smart_health_assistant) · Python project
+- [Nasiko](https://github.com/vedp2521154/nasiko) · Fork of an open runtime for AI agents
+- [RocketRide Server](https://github.com/vedp2521154/rocketride-server) · Fork of an AI pipeline engine
+
+</details>

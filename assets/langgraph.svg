@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="30" viewBox="0 0 116 30" role="img" aria-labelledby="title">
+  <title id="title">LangGraph</title>
+  <rect x=".5" y=".5" width="115" height="29" rx="7" fill="#1B2435" stroke="#3C4964"/>
+  <path fill="#80E4BA" transform="translate(9 6) scale(.75)" d="M5 19H10A5 5 0 115 14ZM19 14A5 5 0 1114 19H19ZM10 5A5 5 0 105 10V5ZM19 5V10A5 5 0 1014 5Z"/>
+  <text x="35" y="19.5" fill="#F6F8FF" font-family="system-ui, Segoe UI, sans-serif" font-size="13" font-weight="650">LangGraph</text>
+</svg>
