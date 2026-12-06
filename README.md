@@ -48,3 +48,17 @@ The Ranchi District Taekwondo Association’s public site for clubs, events, not
 - [RocketRide Server](https://github.com/vedp2521154/rocketride-server) · Fork of an AI pipeline engine
 
 </details>
+
+### Recognition
+
+**BIT Sindri · Innovathon 2026**<br>
+![4th Rank](assets/recognition-rank.svg) · Presented **FinSight** in the innovation challenge.
+
+**National Summer Hackathon 2026**<br>
+![Best Performance](assets/recognition-performance.svg) · SkillStation · Team&nbsp;**DIVINEFINITY**
+
+**Hackathon participation**
+
+- **ET AI Hackathon 2.0** · The Economic Times
+- **CodeStrike 2026** · Bytebattle Global Community
+- **Bharatiya Antariksh Hackathon 2026** · ISRO and Hack2Skill
