@@ -36,6 +36,14 @@ A LangGraph and LangChain assistant that routes student questions to specialized
 
 A TypeScript web app for coordinating rides in a shared campus vehicle, including scheduling, waitlists, and trip history.
 
+**4th place** · Vibe coding competition
+
+<p>
+  <a href="https://travelsolution-sf-15.vercel.app/">
+    <img src="assets/mobility-desk-live.svg" width="460" alt="Open the live Internal Mobility Desk app on Vercel">
+  </a>
+</p>
+
 ### [RDTA Website](https://github.com/vedp2521154/rdta)
 
 The Ranchi District Taekwondo Association’s public site for clubs, events, notices, and achievements, with a protected staff area.

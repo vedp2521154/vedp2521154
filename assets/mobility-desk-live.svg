@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="88" viewBox="0 0 460 88" role="img" aria-labelledby="title">
+  <title id="title">Open the live Internal Mobility Desk app</title>
+  <defs>
+    <linearGradient id="background">
+      <stop stop-color="#162C2C"/>
+      <stop offset="1" stop-color="#182336"/>
+    </linearGradient>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .route { animation: ride 1.4s linear 3; }
+      }
+      @keyframes ride { to { stroke-dashoffset: -30; } }
+    </style>
+  </defs>
+
+  <rect x=".5" y=".5" width="459" height="87" rx="15" fill="url(#background)" stroke="#406359"/>
+  <!-- App icon from https://travelsolution-sf-15.vercel.app/mobility-icon.svg -->
+  <svg x="15" y="15" width="58" height="58" viewBox="0 0 512 512" aria-hidden="true">
+    <rect width="512" height="512" rx="112" fill="#22a06b"/>
+    <path d="M94 257c0-74 50-124 128-124h88c64 0 108 45 108 108v98H94v-82Z" fill="#fff"/>
+    <path d="M140 245h54v-56h-13c-22 0-35 11-41 31v25Zm82 0h143v-8c0-38-20-57-56-57h-87v65Z" fill="#dcfce7"/>
+    <path d="M82 265h348v91H82z" fill="#fff"/>
+    <path d="M105 293h76v35h-76zm103 0h76v35h-76zm103 0h76v35h-76z" fill="#22a06b" opacity=".18"/>
+    <circle cx="160" cy="362" r="48" fill="#123b29"/>
+    <circle cx="160" cy="362" r="21" fill="#d9fbe6"/>
+    <circle cx="352" cy="362" r="48" fill="#123b29"/>
+    <circle cx="352" cy="362" r="21" fill="#d9fbe6"/>
+    <path d="M90 261h332" stroke="#16835a" stroke-width="13" stroke-linecap="round"/>
+    <path d="m93 223 19 38-19 38" fill="none" stroke="#22a06b" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+
+  <text x="91" y="51" fill="#F6F8FF" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="700">Open live app</text>
+  <path d="M240 50l12-12m-8 0h8v8" fill="none" stroke="#91EDBD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M270 19v50" stroke="#46645F"/>
+
+  <path class="route" d="M292 60c30 0 33-31 58-31s37 30 78 30" fill="none" stroke="#65C99A" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+  <g fill="#1B2A35" stroke="#91EDBD" stroke-width="2">
+    <circle cx="292" cy="60" r="5"/>
+    <circle cx="350" cy="29" r="7"/>
+    <circle cx="428" cy="59" r="5"/>
+  </g>
+  <circle cx="350" cy="29" r="2.5" fill="#91EDBD"/>
+</svg>
