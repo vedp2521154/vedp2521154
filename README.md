@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" width="960" alt="Ved Prakash, @vedp2521154">
+  <img src="https://raw.githubusercontent.com/vedp2521154/vedp2521154/refs/heads/main/assets/profile-banner.svg" width="960" alt="Ved Prakash, @vedp2521154">
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 A Python task execution system built from first principles to explore scheduling, worker failures, retries, and fault tolerance.
 
 <p>
-  <img src="assets/task-flow.svg" width="960" alt="Illustration of a task moving from the queue to a worker, then completing. A failed task can be retried.">
+  <img src="https://raw.githubusercontent.com/vedp2521154/vedp2521154/refs/heads/main/assets/task-flow.svg" width="960" alt="Illustration of a task moving from the queue to a worker, then completing. A failed task can be retried.">
 </p>
 
 ### [University Management Assistant](https://github.com/vedp2521154/University_Management_System)
@@ -40,7 +40,7 @@ A TypeScript web app for coordinating rides in a shared campus vehicle, includin
 
 <p>
   <a href="https://travelsolution-sf-15.vercel.app/">
-    <img src="assets/mobility-desk-live.svg" width="460" alt="Open the live Internal Mobility Desk app on Vercel">
+    <img src="https://raw.githubusercontent.com/vedp2521154/vedp2521154/refs/heads/main/assets/mobility-desk-live.svg" width="460" alt="Open the live Internal Mobility Desk app on Vercel">
   </a>
 </p>
 
@@ -50,7 +50,7 @@ The Ranchi District Taekwondo Association’s public site for clubs, events, not
 
 <p>
   <a href="https://rdta-lemon.vercel.app/">
-    <img src="assets/rdta-mat.svg" width="680" alt="Visit the Ranchi District Taekwondo Association website">
+    <img src="https://raw.githubusercontent.com/vedp2521154/vedp2521154/refs/heads/main/assets/rdta-mat.svg" width="680" alt="Visit the Ranchi District Taekwondo Association website">
   </a>
 </p>
 
