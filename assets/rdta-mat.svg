@@ -18,8 +18,8 @@
     </clipPath>
     <style>
       @media (prefers-reduced-motion: no-preference) {
-        .trace { animation: lap 4.5s ease-in-out both; }
-        .ripple { animation: ripple 1.5s ease-out 3; }
+        .trace { animation: lap 4.5s ease-in-out infinite; }
+        .ripple { animation: ripple 1.5s ease-out infinite; }
       }
       @keyframes lap {
         from { stroke-dashoffset: 100; }
@@ -27,7 +27,8 @@
       }
       .ripple { transform-box: fill-box; transform-origin: center; }
       @keyframes ripple {
-        from { opacity: .8; transform: scale(.7); }
+        from { opacity: 0; transform: scale(.7); }
+        15% { opacity: .8; }
         to { opacity: 0; transform: scale(1.8); }
       }
     </style>

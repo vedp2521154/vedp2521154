@@ -10,9 +10,9 @@
     </clipPath>
     <style>
       @media (prefers-reduced-motion: no-preference) {
-        .packet { animation: travel 4.8s ease-in-out both; }
-        .worker { animation: process 4.8s ease-in-out; }
-        .complete { animation: finish 4.8s ease-in-out; }
+        .packet { animation: travel 4.8s ease-in-out infinite; }
+        .worker { animation: process 4.8s ease-in-out infinite; }
+        .complete { animation: finish 4.8s ease-in-out infinite; }
       }
       @keyframes travel {
         0%, 68%, 100% { opacity: 0; }

@@ -23,9 +23,9 @@
     <style>
       .satellite { transform-origin: 744px 151px; }
       @media (prefers-reduced-motion: no-preference) {
-        .outer { animation: orbit 4.8s cubic-bezier(.42, 0, .58, 1); }
-        .inner { animation: orbit 4.8s cubic-bezier(.42, 0, .58, 1) reverse; }
-        .cursor { animation: cursor 1.55s ease-in-out 3; }
+        .outer { animation: orbit 4.8s cubic-bezier(.42, 0, .58, 1) infinite; }
+        .inner { animation: orbit 4.8s cubic-bezier(.42, 0, .58, 1) infinite reverse; }
+        .cursor { animation: cursor 1.55s ease-in-out infinite; }
       }
       @keyframes orbit { to { transform: rotate(360deg); } }
       @keyframes cursor { 50% { opacity: .18; } }
