@@ -28,9 +28,9 @@ A Python task execution system built from first principles to explore scheduling
   <img src="https://raw.githubusercontent.com/vedp2521154/vedp2521154/refs/heads/main/assets/task-flow.svg" width="960" alt="Illustration of a task moving from the queue to a worker, then completing. A failed task can be retried.">
 </p>
 
-### [University Management Assistant](https://github.com/vedp2521154/University_Management_System)
+### [InferenceBench](https://github.com/vedp2521154/inferencebench-python-cpp)
 
-A LangGraph and LangChain assistant that routes student questions to specialized agents for admissions, exams, fees, and scholarships.
+Benchmarks ONNX inference in Python and C++ using the same model and input. It checks that predictions match and compares latency, throughput, and memory use.
 
 ### [Internal Mobility Desk](https://github.com/vedp2521154/vibe-1-sf15)
 
