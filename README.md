@@ -32,6 +32,12 @@ A Python task execution system built from first principles to explore scheduling
 
 Benchmarks ONNX inference in Python and C++ using the same model and input. It checks that predictions match and compares latency, throughput, and memory use.
 
+<p>
+  <a href="https://github.com/vedp2521154/inferencebench-python-cpp/actions/runs/52234832671">
+    <img src="https://raw.githubusercontent.com/vedp2521154/vedp2521154/refs/heads/main/assets/inferencebench.svg" width="820" alt="SqueezeNet on Windows CI, 12 timed runs each. Python averaged 5.232 ms and 191.1 images/s. C++ averaged 5.206 ms and 192.0 images/s. View the benchmark run.">
+  </a>
+</p>
+
 ### [Internal Mobility Desk](https://github.com/vedp2521154/vibe-1-sf15)
 
 A TypeScript web app for coordinating rides in a shared campus vehicle, including scheduling, waitlists, and trip history.
